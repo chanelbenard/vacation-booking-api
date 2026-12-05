@@ -62,6 +62,23 @@ Linux/macOS:
 
 `./mvnw spring-boot:run`
 
+## Testing and Technical Improvements
+
+- Externalized database credentials using environment variables.
+- Configured a local MySQL development environment.
+- Implemented database access controls following the principle of least privilege.
+- Configured Hibernate schema validation.
+- Verified REST API customer retrieval using sample data.
+- Implemented an automated checkout unit test using JUnit 5 and Mockito to validate vacation and excursion price calculations.
+
+### Running the Checkout Unit Test
+
+Windows:
+
+`.\mvnw.cmd "-Dtest=CheckoutServiceImplTest" test`
+
+The checkout unit test uses mocked repositories and does not require a running MySQL server.
+
 ## Planned Improvements
 
 - Automated unit and integration testing
@@ -69,7 +86,7 @@ Linux/macOS:
 - Centralized exception handling
 - OpenAPI documentation
 - Continuous integration using GitHub Actions
-- Environment-based database configuration
+
 
 ## Project Background
 
